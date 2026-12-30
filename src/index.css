@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #0f4c5c;
+  --primary-hover: #0a3642;
+  --secondary-color: #e07a5f;
+  --secondary-hover: #c96449;
+  --accent-amber: #f4a261;
+  --sand-bg: #faf7f2;
+  --background: #ffffff;
+  --foreground: #182226;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select {
+    cursor: pointer;
+  }
+
+  button:active,
+  a:active {
+    transform: scale(0.985);
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.bg-sand-soft {
+  background-color: #faf7f2;
+}
+
+.bg-teal-deep {
+  background: linear-gradient(135deg, #0a2e38 0%, #0f4c5c 60%, #155e70 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-fade-in {
+  animation: 0.2s ease-out both fadeIn;
+}
+
+.animate-modal-in {
+  animation: 0.24s cubic-bezier(0.16, 1, 0.3, 1) both modalPopIn;
+}
+
+.animate-drawer-in {
+  animation: 0.26s cubic-bezier(0.16, 1, 0.3, 1) both slideInRight;
+}
+
+.animate-page-in {
+  animation: 0.25s ease-out both pageFadeIn;
+}
+
+.animate-float-gentle {
+  animation: 4.5s ease-in-out infinite floatGentle;
+}
