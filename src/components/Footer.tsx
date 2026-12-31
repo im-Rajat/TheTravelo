@@ -26,7 +26,7 @@ export function Footer() {
           {/* Brand + Subscribe */}
           <div className="space-y-4">
             <Link to="/" className="inline-block">
-              <BrandLogo variant="light" />
+              <BrandLogo variant="light" size="footer" />
             </Link>
             <p className="text-xs leading-relaxed text-white/75">
               Handcrafted holidays, luxury ocean cruises, curated boutique hotels, and express visa
