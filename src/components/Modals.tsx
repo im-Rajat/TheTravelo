@@ -29,14 +29,14 @@ export function InquiryModal() {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div
-        className="animate-fade-in fixed inset-0 bg-[#0a2e38]/65 backdrop-blur-xs"
+        className="animate-fade-in fixed inset-0 bg-[#0f1f4b]/65 backdrop-blur-xs"
         onClick={closeInquiry}
       />
       <div className="animate-modal-in relative z-10 w-full max-w-lg overflow-hidden rounded-3xl bg-white shadow-2xl">
         <div className="bg-teal-deep px-6 py-5 text-white">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#f4a261]">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#fbbf24]">
                 <Sparkles className="h-3 w-3" />
                 {inquiry.category} Concierge
               </span>
@@ -58,7 +58,7 @@ export function InquiryModal() {
             <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white/10 px-3.5 py-2 text-xs">
               <span className="font-medium text-white">{inquiry.defaultItem}</span>
               {inquiry.priceLabel && (
-                <span className="font-bold text-[#f4a261]">{inquiry.priceLabel}</span>
+                <span className="font-bold text-[#fbbf24]">{inquiry.priceLabel}</span>
               )}
             </div>
           )}
@@ -68,18 +68,18 @@ export function InquiryModal() {
           {submitted ? (
             <div className="py-6 text-center">
               <CheckCircle2 className="mx-auto h-14 w-14 text-emerald-600" />
-              <h3 className="font-display mt-4 text-2xl font-bold text-[#0a2e38]">
+              <h3 className="font-display mt-4 text-2xl font-bold text-[#0f1f4b]">
                 Request Confirmed!
               </h3>
               <p className="mx-auto mt-2 max-w-sm text-sm text-gray-600">
                 Thank you, <span className="font-semibold text-[#182226]">{name}</span>. A dedicated
                 THE TRAVELO expert will reach out on{' '}
-                <span className="font-semibold text-[#0f4c5c]">{phone}</span> with the best quote.
+                <span className="font-semibold text-[#1d4ed8]">{phone}</span> with the best quote.
               </p>
               <button
                 type="button"
                 onClick={closeInquiry}
-                className="mt-6 rounded-xl bg-[#0f4c5c] px-6 py-2.5 text-sm font-bold text-white transition hover:bg-[#0a3642]"
+                className="mt-6 rounded-xl bg-[#1d4ed8] px-6 py-2.5 text-sm font-bold text-white transition hover:bg-[#1e3a8a]"
               >
                 Done
               </button>
@@ -97,7 +97,7 @@ export function InquiryModal() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Rohan Mehta"
-                    className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                   />
                 </div>
                 <div>
@@ -110,7 +110,7 @@ export function InquiryModal() {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                   />
                 </div>
               </div>
@@ -126,7 +126,7 @@ export function InquiryModal() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                   />
                 </div>
                 <div>
@@ -136,7 +136,7 @@ export function InquiryModal() {
                   <select
                     value={travelers}
                     onChange={(e) => setTravelers(e.target.value)}
-                    className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                   >
                     {['1', '2', '3', '4', '5', '6+'].map((n) => (
                       <option key={n} value={n}>
@@ -155,7 +155,7 @@ export function InquiryModal() {
                   type="date"
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
-                  className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                  className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -168,18 +168,18 @@ export function InquiryModal() {
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Preferred hotel tier, flexible dates, meal preferences..."
-                  className="w-full resize-none rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                  className="w-full resize-none rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full rounded-xl bg-[#e07a5f] py-3 text-sm font-bold text-white shadow-md transition hover:bg-[#c96449]"
+                className="w-full rounded-xl bg-[#ff6b4a] py-3 text-sm font-bold text-white shadow-md transition hover:bg-[#e85535]"
               >
                 Request Instant Quote
               </button>
               <p className="flex items-center justify-center gap-1.5 text-[11px] text-gray-500">
-                <ShieldCheck className="h-3.5 w-3.5 text-[#0f4c5c]" />
+                <ShieldCheck className="h-3.5 w-3.5 text-[#1d4ed8]" />
                 Zero hidden charges · Free cancellation guidance
               </p>
             </form>
@@ -218,7 +218,7 @@ export function FeedbackModal() {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div
-        className="animate-fade-in fixed inset-0 bg-[#0a2e38]/65 backdrop-blur-xs"
+        className="animate-fade-in fixed inset-0 bg-[#0f1f4b]/65 backdrop-blur-xs"
         onClick={closeFeedback}
       />
       <div className="animate-modal-in relative z-10 w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-2xl">
@@ -251,7 +251,7 @@ export function FeedbackModal() {
                 >
                   <Star
                     className={`h-7 w-7 ${
-                      star <= rating ? 'fill-[#f4a261] text-[#f4a261]' : 'text-gray-300'
+                      star <= rating ? 'fill-[#fbbf24] text-[#fbbf24]' : 'text-gray-300'
                     }`}
                   />
                 </button>
@@ -267,7 +267,7 @@ export function FeedbackModal() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Priya Kapoor"
-              className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+              className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -278,7 +278,7 @@ export function FeedbackModal() {
               value={trip}
               onChange={(e) => setTrip(e.target.value)}
               placeholder="e.g. Bali Honeymoon"
-              className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+              className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -290,13 +290,13 @@ export function FeedbackModal() {
               value={review}
               onChange={(e) => setReview(e.target.value)}
               placeholder="Share what made your journey special..."
-              className="w-full resize-none rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5 text-sm focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+              className="w-full resize-none rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5 text-sm focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full rounded-xl bg-[#e07a5f] py-3 text-sm font-bold text-white transition hover:bg-[#c96449]"
+            className="w-full rounded-xl bg-[#ff6b4a] py-3 text-sm font-bold text-white transition hover:bg-[#e85535]"
           >
             Publish Review
           </button>
@@ -315,11 +315,11 @@ export function ToastContainer() {
       {toasts.map((t) => (
         <div
           key={t.id}
-          className="animate-modal-in flex items-center gap-2.5 rounded-2xl border border-white/10 bg-[#0a2e38] px-4 py-3 text-xs font-semibold text-white shadow-xl"
+          className="animate-modal-in flex items-center gap-2.5 rounded-2xl border border-white/10 bg-[#0f1f4b] px-4 py-3 text-xs font-semibold text-white shadow-xl"
         >
           <CheckCircle2
             className={`h-4 w-4 shrink-0 ${
-              t.type === 'success' ? 'text-[#f4a261]' : 'text-sky-300'
+              t.type === 'success' ? 'text-[#fbbf24]' : 'text-sky-300'
             }`}
           />
           {t.message}

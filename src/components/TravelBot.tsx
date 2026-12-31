@@ -281,8 +281,8 @@ export function TravelBot() {
           <div className="bg-teal-deep flex items-center justify-between px-4 py-3.5 text-white">
             <div className="flex items-center gap-2.5">
               <span className="relative flex h-9 w-9 items-center justify-center rounded-full bg-white/15">
-                <Bot className="h-5 w-5 text-[#f4a261]" />
-                <span className="absolute bottom-0 right-0 h-2.5 w-2.5 rounded-full border-2 border-[#0f4c5c] bg-emerald-400" />
+                <Bot className="h-5 w-5 text-[#fbbf24]" />
+                <span className="absolute bottom-0 right-0 h-2.5 w-2.5 rounded-full border-2 border-[#1d4ed8] bg-emerald-400" />
               </span>
               <div>
                 <p className="text-sm font-bold leading-tight">THE TRAVELO Assistant</p>
@@ -300,7 +300,7 @@ export function TravelBot() {
           </div>
 
           {/* Messages */}
-          <div className="flex-1 space-y-3 overflow-y-auto bg-[#faf7f2] p-4 text-xs">
+          <div className="flex-1 space-y-3 overflow-y-auto bg-[#f4f7fc] p-4 text-xs">
             {messages.map((msg) => (
               <div
                 key={msg.id}
@@ -312,7 +312,7 @@ export function TravelBot() {
                   <div
                     className={`max-w-[90%] rounded-2xl px-3.5 py-2.5 leading-relaxed shadow-xs ${
                       msg.sender === 'user'
-                        ? 'rounded-br-sm bg-[#0f4c5c] text-white'
+                        ? 'rounded-br-sm bg-[#1d4ed8] text-white'
                         : 'rounded-bl-sm border border-gray-200/70 bg-white text-[#182226]'
                     }`}
                   >
@@ -326,21 +326,21 @@ export function TravelBot() {
                     <button
                       type="button"
                       onClick={() => handleSelectRegion('Domestic')}
-                      className="rounded-full border border-[#0f4c5c]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f4c5c] shadow-xs transition hover:border-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                      className="rounded-full border border-[#1d4ed8]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1d4ed8] shadow-xs transition hover:border-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                     >
                       Domestic
                     </button>
                     <button
                       type="button"
                       onClick={() => handleSelectRegion('International')}
-                      className="rounded-full border border-[#0f4c5c]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f4c5c] shadow-xs transition hover:border-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                      className="rounded-full border border-[#1d4ed8]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1d4ed8] shadow-xs transition hover:border-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                     >
                       International
                     </button>
                     <button
                       type="button"
                       onClick={handleSelectContact}
-                      className="rounded-full border border-[#0f4c5c]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f4c5c] shadow-xs transition hover:border-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                      className="rounded-full border border-[#1d4ed8]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1d4ed8] shadow-xs transition hover:border-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                     >
                       Contact
                     </button>
@@ -353,7 +353,7 @@ export function TravelBot() {
                     <button
                       type="button"
                       onClick={() => handleSelectPackage(msg.region!)}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-[#0f4c5c]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f4c5c] shadow-xs transition hover:border-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#1d4ed8]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1d4ed8] shadow-xs transition hover:border-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                     >
                       <Package className="h-3.5 w-3.5" />
                       Package
@@ -361,7 +361,7 @@ export function TravelBot() {
                     <button
                       type="button"
                       onClick={() => handleSelectFlight(msg.region!)}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-[#0f4c5c]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f4c5c] shadow-xs transition hover:border-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#1d4ed8]/30 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1d4ed8] shadow-xs transition hover:border-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                     >
                       <Plane className="h-3.5 w-3.5" />
                       Flight
@@ -369,7 +369,7 @@ export function TravelBot() {
                     <button
                       type="button"
                       onClick={resetToMainMenu}
-                      className="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-transparent px-3 py-1.5 text-[11px] font-medium text-gray-500 transition hover:bg-white hover:text-[#0a2e38]"
+                      className="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-transparent px-3 py-1.5 text-[11px] font-medium text-gray-500 transition hover:bg-white hover:text-[#0f1f4b]"
                     >
                       <ArrowLeft className="h-3 w-3" />
                       Back
@@ -390,7 +390,7 @@ export function TravelBot() {
                       placeholder={
                         msg.region === 'Domestic' ? 'From (e.g. Delhi)' : 'From (e.g. New Delhi)'
                       }
-                      className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3 py-2 text-xs focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                      className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3 py-2 text-xs focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                     />
                     <input
                       type="text"
@@ -399,12 +399,12 @@ export function TravelBot() {
                       placeholder={
                         msg.region === 'Domestic' ? 'To (e.g. Goa, Srinagar)' : 'To (e.g. Dubai, Bali)'
                       }
-                      className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3 py-2 text-xs focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                      className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3 py-2 text-xs focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                     />
                     <select
                       value={cabin}
                       onChange={(e) => setCabin(e.target.value)}
-                      className="w-full rounded-xl border border-gray-200 bg-[#faf7f2] px-3 py-2 text-xs focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+                      className="w-full rounded-xl border border-gray-200 bg-[#f4f7fc] px-3 py-2 text-xs focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
                     >
                       <option value="">Any Class</option>
                       <option value="Economy">Economy</option>
@@ -413,7 +413,7 @@ export function TravelBot() {
                     <div className="flex items-center gap-2">
                       <button
                         type="submit"
-                        className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#e07a5f] py-2 text-xs font-bold text-white transition hover:bg-[#c96449]"
+                        className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#ff6b4a] py-2 text-xs font-bold text-white transition hover:bg-[#e85535]"
                       >
                         <Search className="h-3.5 w-3.5" />
                         Check Approx. Fare
@@ -438,7 +438,7 @@ export function TravelBot() {
                         className="flex items-center justify-between gap-2 rounded-2xl border border-gray-200/80 bg-white px-3.5 py-2.5 shadow-xs"
                       >
                         <div>
-                          <p className="text-xs font-bold text-[#0a2e38]">
+                          <p className="text-xs font-bold text-[#0f1f4b]">
                             {fl.fromCode} → {fl.toCode}
                           </p>
                           <p className="text-[11px] text-gray-500">
@@ -446,10 +446,10 @@ export function TravelBot() {
                           </p>
                         </div>
                         <div className="text-right">
-                          <p className="text-xs font-extrabold text-[#0f4c5c]">
+                          <p className="text-xs font-extrabold text-[#1d4ed8]">
                             {formatINR(fl.price)}
                           </p>
-                          <p className="text-[10px] font-semibold text-[#e07a5f]">approx / pax</p>
+                          <p className="text-[10px] font-semibold text-[#ff6b4a]">approx / pax</p>
                         </div>
                       </div>
                     ))}
@@ -457,14 +457,14 @@ export function TravelBot() {
                       <Link
                         to="/flights"
                         onClick={closeBot}
-                        className="rounded-full bg-[#0f4c5c] px-3 py-1.5 text-[11px] font-bold text-white hover:bg-[#0a3642]"
+                        className="rounded-full bg-[#1d4ed8] px-3 py-1.5 text-[11px] font-bold text-white hover:bg-[#1e3a8a]"
                       >
                         View All Routes
                       </Link>
                       <button
                         type="button"
                         onClick={handleSelectContact}
-                        className="rounded-full border border-[#e07a5f] bg-white px-3 py-1.5 text-[11px] font-bold text-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                        className="rounded-full border border-[#ff6b4a] bg-white px-3 py-1.5 text-[11px] font-bold text-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                       >
                         Contact Us
                       </button>
@@ -487,20 +487,20 @@ export function TravelBot() {
                         key={dest.id}
                         to={`/destinations/${dest.slug}`}
                         onClick={closeBot}
-                        className="flex items-center justify-between gap-2 rounded-2xl border border-gray-200/80 bg-white px-3.5 py-2.5 shadow-xs transition hover:border-[#e07a5f]"
+                        className="flex items-center justify-between gap-2 rounded-2xl border border-gray-200/80 bg-white px-3.5 py-2.5 shadow-xs transition hover:border-[#ff6b4a]"
                       >
                         <div className="flex items-center gap-2">
-                          <MapPin className="h-3.5 w-3.5 shrink-0 text-[#e07a5f]" />
+                          <MapPin className="h-3.5 w-3.5 shrink-0 text-[#ff6b4a]" />
                           <div>
-                            <p className="text-xs font-bold text-[#0a2e38]">{dest.name}</p>
+                            <p className="text-xs font-bold text-[#0f1f4b]">{dest.name}</p>
                             <p className="text-[11px] text-gray-500">{dest.idealDuration}</p>
                           </div>
                         </div>
                         <div className="text-right">
-                          <p className="text-xs font-extrabold text-[#0f4c5c]">
+                          <p className="text-xs font-extrabold text-[#1d4ed8]">
                             {formatINR(dest.startingPrice)}
                           </p>
-                          <p className="text-[10px] font-semibold text-[#e07a5f]">approx / pax</p>
+                          <p className="text-[10px] font-semibold text-[#ff6b4a]">approx / pax</p>
                         </div>
                       </Link>
                     ))}
@@ -508,7 +508,7 @@ export function TravelBot() {
                       <Link
                         to="/destinations"
                         onClick={closeBot}
-                        className="rounded-full bg-[#0f4c5c] px-3 py-1.5 text-[11px] font-bold text-white"
+                        className="rounded-full bg-[#1d4ed8] px-3 py-1.5 text-[11px] font-bold text-white"
                       >
                         View All Packages
                       </Link>
@@ -528,9 +528,9 @@ export function TravelBot() {
                   <div className="mt-2 w-full space-y-2 rounded-2xl border border-gray-200/80 bg-white p-3 shadow-xs">
                     <a
                       href={SITE_CONTACT.phoneHref}
-                      className="flex items-center gap-2 rounded-xl bg-[#faf7f2] px-3 py-2 font-semibold text-[#0a2e38] hover:bg-[#f1e9dd]"
+                      className="flex items-center gap-2 rounded-xl bg-[#f4f7fc] px-3 py-2 font-semibold text-[#0f1f4b] hover:bg-[#e8eef9]"
                     >
-                      <Phone className="h-3.5 w-3.5 text-[#0f4c5c]" />
+                      <Phone className="h-3.5 w-3.5 text-[#1d4ed8]" />
                       {SITE_CONTACT.phoneDisplay}
                     </a>
                     <a
@@ -544,16 +544,16 @@ export function TravelBot() {
                     </a>
                     <a
                       href={`mailto:${SITE_CONTACT.email}`}
-                      className="flex items-center gap-2 rounded-xl bg-[#faf7f2] px-3 py-2 font-semibold text-[#0a2e38] hover:bg-[#f1e9dd]"
+                      className="flex items-center gap-2 rounded-xl bg-[#f4f7fc] px-3 py-2 font-semibold text-[#0f1f4b] hover:bg-[#e8eef9]"
                     >
-                      <Mail className="h-3.5 w-3.5 text-[#e07a5f]" />
+                      <Mail className="h-3.5 w-3.5 text-[#ff6b4a]" />
                       {SITE_CONTACT.email}
                     </a>
                     <div className="flex items-center gap-2 pt-1">
                       <Link
                         to="/contact-us"
                         onClick={closeBot}
-                        className="flex-1 rounded-xl bg-[#0f4c5c] py-2 text-center text-[11px] font-bold text-white"
+                        className="flex-1 rounded-xl bg-[#1d4ed8] py-2 text-center text-[11px] font-bold text-white"
                       >
                         Open Contact Page
                       </Link>
@@ -584,12 +584,12 @@ export function TravelBot() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Type your question..."
-              className="min-w-0 flex-1 rounded-full border border-gray-200 bg-[#faf7f2] px-4 py-2 text-xs focus:border-[#0f4c5c] focus:bg-white focus:outline-none"
+              className="min-w-0 flex-1 rounded-full border border-gray-200 bg-[#f4f7fc] px-4 py-2 text-xs focus:border-[#1d4ed8] focus:bg-white focus:outline-none"
             />
             <button
               type="submit"
               aria-label="Send message"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0f4c5c] text-white transition hover:bg-[#e07a5f]"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#1d4ed8] text-white transition hover:bg-[#ff6b4a]"
             >
               <Send className="h-4 w-4" />
             </button>
@@ -602,13 +602,13 @@ export function TravelBot() {
         type="button"
         onClick={toggleBot}
         aria-label={botOpen ? 'Close travel assistant' : 'Open travel assistant'}
-        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-[#0f4c5c] text-white shadow-2xl ring-4 ring-white/80 transition duration-200 hover:scale-105 hover:bg-[#0a3642]"
+        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-[#1d4ed8] text-white shadow-2xl ring-4 ring-white/80 transition duration-200 hover:scale-105 hover:bg-[#1e3a8a]"
       >
         {botOpen ? (
           <X className="h-6 w-6" />
         ) : (
           <>
-            <Bot className="h-7 w-7 text-[#f4a261] transition group-hover:scale-110" />
+            <Bot className="h-7 w-7 text-[#fbbf24] transition group-hover:scale-110" />
             <span className="absolute right-0.5 top-0.5 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-400" />
           </>
         )}

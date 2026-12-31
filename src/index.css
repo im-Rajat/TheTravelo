@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --primary-color: #0f4c5c;
-  --primary-hover: #0a3642;
-  --secondary-color: #e07a5f;
-  --secondary-hover: #c96449;
-  --accent-amber: #f4a261;
-  --sand-bg: #faf7f2;
+  --primary-color: #1d4ed8;
+  --primary-hover: #1e3a8a;
+  --secondary-color: #ff6b4a;
+  --secondary-hover: #e85535;
+  --accent-amber: #fbbf24;
+  --sand-bg: #f4f7fc;
   --background: #ffffff;
   --foreground: #182226;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -43,11 +43,11 @@
 }
 
 .bg-sand-soft {
-  background-color: #faf7f2;
+  background-color: #f4f7fc;
 }
 
 .bg-teal-deep {
-  background: linear-gradient(135deg, #0a2e38 0%, #0f4c5c 60%, #155e70 100%);
+  background: linear-gradient(135deg, #0f1f4b 0%, #1d4ed8 60%, #2563eb 100%);
 }
 
 .no-scrollbar::-webkit-scrollbar {

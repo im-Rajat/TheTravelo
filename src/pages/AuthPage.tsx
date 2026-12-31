@@ -44,7 +44,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
 
         {/* Form Panel */}
         <div className="p-8 sm:p-10">
-          <h1 className="font-display text-3xl font-bold text-[#0a2e38]">
+          <h1 className="font-display text-3xl font-bold text-[#0f1f4b]">
             {isSignup ? 'Create Account' : 'Welcome Back'}
           </h1>
           <p className="mt-1.5 text-xs text-gray-500">
@@ -57,7 +57,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
             {isSignup && (
               <div>
                 <label className="mb-1 block text-xs font-semibold text-gray-700">Full Name</label>
-                <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5">
+                <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5">
                   <User className="h-4 w-4 text-gray-400" />
                   <input
                     required
@@ -73,7 +73,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
 
             <div>
               <label className="mb-1 block text-xs font-semibold text-gray-700">Email</label>
-              <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5">
+              <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5">
                 <Mail className="h-4 w-4 text-gray-400" />
                 <input
                   required
@@ -88,7 +88,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
 
             <div>
               <label className="mb-1 block text-xs font-semibold text-gray-700">Password</label>
-              <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-[#faf7f2] px-3.5 py-2.5">
+              <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-[#f4f7fc] px-3.5 py-2.5">
                 <Lock className="h-4 w-4 text-gray-400" />
                 <input
                   required
@@ -104,7 +104,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
 
             <button
               type="submit"
-              className="w-full rounded-xl bg-[#e07a5f] py-3 text-sm font-bold text-white transition hover:bg-[#c96449]"
+              className="w-full rounded-xl bg-[#ff6b4a] py-3 text-sm font-bold text-white transition hover:bg-[#e85535]"
             >
               {isSignup ? 'Create Account' : 'Sign In'}
             </button>
@@ -114,7 +114,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
             {isSignup ? 'Already have an account?' : 'New to THE TRAVELO?'}{' '}
             <Link
               to={isSignup ? '/login' : '/signup'}
-              className="font-bold text-[#0f4c5c] hover:text-[#e07a5f]"
+              className="font-bold text-[#1d4ed8] hover:text-[#ff6b4a]"
             >
               {isSignup ? 'Sign In' : 'Create Account'}
             </Link>

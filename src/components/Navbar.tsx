@@ -54,9 +54,9 @@ export function Navbar() {
   const navLinkClass = (path: string) => {
     const active = pathname === path || (path !== '/' && pathname.startsWith(path));
     if (solidHeader) {
-      return `transition hover:text-[#e07a5f] ${active ? 'text-[#e07a5f] font-semibold' : 'text-[#182226]'}`;
+      return `transition hover:text-[#ff6b4a] ${active ? 'text-[#ff6b4a] font-semibold' : 'text-[#182226]'}`;
     }
-    return `transition hover:text-[#f4a261] ${active ? 'text-[#f4a261] font-semibold' : 'text-white/95'}`;
+    return `transition hover:text-[#fbbf24] ${active ? 'text-[#fbbf24] font-semibold' : 'text-white/95'}`;
   };
 
   return (
@@ -65,7 +65,7 @@ export function Navbar() {
         className={`fixed left-0 right-0 top-0 z-40 transition-all duration-300 ${
           solidHeader
             ? 'border-b border-gray-200/80 bg-white/95 text-[#182226] shadow-sm backdrop-blur-md'
-            : 'bg-gradient-to-b from-[#0a2e38]/80 to-transparent text-white'
+            : 'bg-gradient-to-b from-[#0f1f4b]/80 to-transparent text-white'
         }`}
       >
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -97,7 +97,7 @@ export function Navbar() {
                   <div className="rounded-2xl border border-gray-100 bg-white p-5 text-[#182226] shadow-2xl">
                     <div className="grid grid-cols-2 gap-6">
                       <div>
-                        <p className="mb-2.5 text-[10px] font-bold uppercase tracking-wider text-[#0f4c5c]">
+                        <p className="mb-2.5 text-[10px] font-bold uppercase tracking-wider text-[#1d4ed8]">
                           Domestic
                         </p>
                         <ul className="space-y-1.5">
@@ -105,9 +105,9 @@ export function Navbar() {
                             <li key={d.id}>
                               <Link
                                 to={`/destinations/${d.slug}`}
-                                className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs font-medium text-gray-700 transition hover:bg-[#faf7f2] hover:text-[#e07a5f]"
+                                className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs font-medium text-gray-700 transition hover:bg-[#f4f7fc] hover:text-[#ff6b4a]"
                               >
-                                <MapPin className="h-3.5 w-3.5 text-[#e07a5f]/80" />
+                                <MapPin className="h-3.5 w-3.5 text-[#ff6b4a]/80" />
                                 {d.name}
                               </Link>
                             </li>
@@ -115,7 +115,7 @@ export function Navbar() {
                         </ul>
                       </div>
                       <div>
-                        <p className="mb-2.5 text-[10px] font-bold uppercase tracking-wider text-[#0f4c5c]">
+                        <p className="mb-2.5 text-[10px] font-bold uppercase tracking-wider text-[#1d4ed8]">
                           International
                         </p>
                         <ul className="space-y-1.5">
@@ -123,9 +123,9 @@ export function Navbar() {
                             <li key={d.id}>
                               <Link
                                 to={`/destinations/${d.slug}`}
-                                className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs font-medium text-gray-700 transition hover:bg-[#faf7f2] hover:text-[#e07a5f]"
+                                className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs font-medium text-gray-700 transition hover:bg-[#f4f7fc] hover:text-[#ff6b4a]"
                               >
-                                <MapPin className="h-3.5 w-3.5 text-[#0f4c5c]/70" />
+                                <MapPin className="h-3.5 w-3.5 text-[#1d4ed8]/70" />
                                 {d.name}
                               </Link>
                             </li>
@@ -136,7 +136,7 @@ export function Navbar() {
                     <div className="mt-4 border-t border-gray-100 pt-3">
                       <Link
                         to="/destinations"
-                        className="text-xs font-semibold text-[#0f4c5c] transition hover:text-[#e07a5f]"
+                        className="text-xs font-semibold text-[#1d4ed8] transition hover:text-[#ff6b4a]"
                       >
                         Explore all {DESTINATIONS.length} destinations →
                       </Link>
@@ -164,8 +164,8 @@ export function Navbar() {
           <div className="hidden items-center gap-3 lg:flex">
             <a
               href={SITE_CONTACT.phoneHref}
-              className={`flex items-center gap-1.5 text-xs font-semibold transition hover:text-[#e07a5f] ${
-                solidHeader ? 'text-[#0f4c5c]' : 'text-white/90'
+              className={`flex items-center gap-1.5 text-xs font-semibold transition hover:text-[#ff6b4a] ${
+                solidHeader ? 'text-[#1d4ed8]' : 'text-white/90'
               }`}
             >
               <Phone className="h-3.5 w-3.5" />
@@ -181,7 +181,7 @@ export function Navbar() {
                   category: 'Trip',
                 })
               }
-              className="flex items-center gap-1.5 rounded-full bg-[#e07a5f] px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#c96449]"
+              className="flex items-center gap-1.5 rounded-full bg-[#ff6b4a] px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#e85535]"
             >
               <Sparkles className="h-3.5 w-3.5" />
               Plan a Trip
@@ -191,7 +191,7 @@ export function Navbar() {
               <div className="flex items-center gap-2">
                 <span
                   className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold ${
-                    solidHeader ? 'bg-[#faf7f2] text-[#0f4c5c]' : 'bg-white/15 text-white'
+                    solidHeader ? 'bg-[#f4f7fc] text-[#1d4ed8]' : 'bg-white/15 text-white'
                   }`}
                 >
                   <UserIcon className="h-3.5 w-3.5" />
@@ -201,7 +201,7 @@ export function Navbar() {
                   type="button"
                   onClick={signOut}
                   aria-label="Sign out"
-                  className={`rounded-full p-2 transition hover:text-[#e07a5f] ${
+                  className={`rounded-full p-2 transition hover:text-[#ff6b4a] ${
                     solidHeader ? 'text-gray-600 hover:bg-gray-100' : 'text-white/80 hover:bg-white/10'
                   }`}
                 >
@@ -225,8 +225,8 @@ export function Navbar() {
                   to="/signup"
                   className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                     solidHeader
-                      ? 'border-[#0f4c5c] text-[#0f4c5c] hover:bg-[#0f4c5c] hover:text-white'
-                      : 'border-white/40 text-white hover:bg-white hover:text-[#0a2e38]'
+                      ? 'border-[#1d4ed8] text-[#1d4ed8] hover:bg-[#1d4ed8] hover:text-white'
+                      : 'border-white/40 text-white hover:bg-white hover:text-[#0f1f4b]'
                   }`}
                 >
                   Sign Up
@@ -241,7 +241,7 @@ export function Navbar() {
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
             className={`rounded-lg p-2 lg:hidden ${
-              solidHeader ? 'text-[#0a2e38] hover:bg-gray-100' : 'text-white hover:bg-white/10'
+              solidHeader ? 'text-[#0f1f4b] hover:bg-gray-100' : 'text-white hover:bg-white/10'
             }`}
           >
             <Menu className="h-6 w-6" />
@@ -253,7 +253,7 @@ export function Navbar() {
       {mobileOpen && (
         <div className="fixed inset-0 z-50 lg:hidden">
           <div
-            className="animate-fade-in fixed inset-0 bg-[#0a2e38]/60 backdrop-blur-xs"
+            className="animate-fade-in fixed inset-0 bg-[#0f1f4b]/60 backdrop-blur-xs"
             onClick={() => setMobileOpen(false)}
           />
           <aside className="animate-drawer-in fixed bottom-0 right-0 top-0 flex w-80 max-w-[85vw] flex-col bg-white shadow-2xl">
@@ -288,7 +288,7 @@ export function Navbar() {
                     to={item.to}
                     className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition ${
                       pathname === item.to
-                        ? 'bg-[#faf7f2] font-semibold text-[#0f4c5c]'
+                        ? 'bg-[#f4f7fc] font-semibold text-[#1d4ed8]'
                         : 'text-[#182226] hover:bg-gray-50'
                     }`}
                   >
@@ -300,9 +300,9 @@ export function Navbar() {
               <div className="mt-6 border-t border-gray-100 pt-5">
                 <a
                   href={SITE_CONTACT.phoneHref}
-                  className="mb-3 flex items-center gap-2 rounded-xl bg-[#faf7f2] px-3.5 py-2.5 text-sm font-semibold text-[#0f4c5c]"
+                  className="mb-3 flex items-center gap-2 rounded-xl bg-[#f4f7fc] px-3.5 py-2.5 text-sm font-semibold text-[#1d4ed8]"
                 >
-                  <Phone className="h-4 w-4 text-[#e07a5f]" />
+                  <Phone className="h-4 w-4 text-[#ff6b4a]" />
                   {SITE_CONTACT.phoneDisplay}
                 </a>
                 <button
@@ -315,7 +315,7 @@ export function Navbar() {
                       category: 'Trip',
                     });
                   }}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#e07a5f] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#c96449]"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#ff6b4a] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#e85535]"
                 >
                   <Sparkles className="h-4 w-4" />
                   Plan a Trip
@@ -342,13 +342,13 @@ export function Navbar() {
                 <div className="grid grid-cols-2 gap-2.5">
                   <Link
                     to="/login"
-                    className="rounded-xl border border-[#0f4c5c] py-2.5 text-center text-xs font-bold text-[#0f4c5c]"
+                    className="rounded-xl border border-[#1d4ed8] py-2.5 text-center text-xs font-bold text-[#1d4ed8]"
                   >
                     Sign In
                   </Link>
                   <Link
                     to="/signup"
-                    className="rounded-xl bg-[#0f4c5c] py-2.5 text-center text-xs font-bold text-white"
+                    className="rounded-xl bg-[#1d4ed8] py-2.5 text-center text-xs font-bold text-white"
                   >
                     Sign Up
                   </Link>

@@ -9,8 +9,8 @@ export function RefundPolicyPage() {
       </section>
 
       <section className="mx-auto max-w-4xl space-y-8 px-4 py-14 text-sm leading-relaxed text-gray-700 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-[#faf7f2] p-6">
-          <h2 className="font-display text-xl font-bold text-[#0a2e38]">1. Flight Bookings</h2>
+        <div className="rounded-3xl bg-[#f4f7fc] p-6">
+          <h2 className="font-display text-xl font-bold text-[#0f1f4b]">1. Flight Bookings</h2>
           <p className="mt-2">
             Airline cancellations, date changes, and refunds strictly follow the fare rules of the
             operating carrier. Refundable fares are processed back to the original payment method
@@ -18,8 +18,8 @@ export function RefundPolicyPage() {
           </p>
         </div>
 
-        <div className="rounded-3xl bg-[#faf7f2] p-6">
-          <h2 className="font-display text-xl font-bold text-[#0a2e38]">2. Holiday Packages</h2>
+        <div className="rounded-3xl bg-[#f4f7fc] p-6">
+          <h2 className="font-display text-xl font-bold text-[#0f1f4b]">2. Holiday Packages</h2>
           <ul className="mt-2 list-disc space-y-1.5 pl-5">
             <li>30+ days before departure: 90% refund of land package cost (less deposits).</li>
             <li>15–29 days before departure: 50% refund or full credit note option.</li>
@@ -27,8 +27,8 @@ export function RefundPolicyPage() {
           </ul>
         </div>
 
-        <div className="rounded-3xl bg-[#faf7f2] p-6">
-          <h2 className="font-display text-xl font-bold text-[#0a2e38]">
+        <div className="rounded-3xl bg-[#f4f7fc] p-6">
+          <h2 className="font-display text-xl font-bold text-[#0f1f4b]">
             3. Visa &amp; Embassy Fees
           </h2>
           <p className="mt-2">
@@ -38,8 +38,8 @@ export function RefundPolicyPage() {
           </p>
         </div>
 
-        <div className="rounded-3xl bg-[#faf7f2] p-6">
-          <h2 className="font-display text-xl font-bold text-[#0a2e38]">4. Cruises &amp; Hotels</h2>
+        <div className="rounded-3xl bg-[#f4f7fc] p-6">
+          <h2 className="font-display text-xl font-bold text-[#0f1f4b]">4. Cruises &amp; Hotels</h2>
           <p className="mt-2">
             Cruise lines and luxury resorts enforce seasonal cancellation windows. Your exact
             cancellation schedule will always be shared transparently on your quote prior to

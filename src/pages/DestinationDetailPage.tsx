@@ -20,13 +20,13 @@ export function DestinationDetailPage() {
   if (!destination) {
     return (
       <div className="mx-auto max-w-3xl px-4 pb-20 pt-36 text-center">
-        <h1 className="font-display text-4xl font-bold text-[#0a2e38]">Destination Not Found</h1>
+        <h1 className="font-display text-4xl font-bold text-[#0f1f4b]">Destination Not Found</h1>
         <p className="mt-3 text-sm text-gray-600">
           We couldn’t locate that destination guide. Explore our full catalog instead.
         </p>
         <Link
           to="/destinations"
-          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#0f4c5c] px-6 py-3 text-sm font-bold text-white"
+          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#1d4ed8] px-6 py-3 text-sm font-bold text-white"
         >
           <ArrowLeft className="h-4 w-4" />
           Back to Destinations
@@ -42,13 +42,13 @@ export function DestinationDetailPage() {
   return (
     <div className="animate-page-in pt-16">
       {/* Banner */}
-      <section className="relative flex min-h-[420px] items-end bg-[#0a2e38] py-12 text-white">
+      <section className="relative flex min-h-[420px] items-end bg-[#0f1f4b] py-12 text-white">
         <img
           src={destination.image}
           alt={destination.name}
           className="absolute inset-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a2e38] via-[#0a2e38]/55 to-[#0a2e38]/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0f1f4b] via-[#0f1f4b]/55 to-[#0f1f4b]/20" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
@@ -58,7 +58,7 @@ export function DestinationDetailPage() {
             <ArrowLeft className="h-3.5 w-3.5" />
             All Destinations
           </Link>
-          <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#f4a261]">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#fbbf24]">
             <span className="flex items-center gap-1">
               <MapPin className="h-3.5 w-3.5" />
               {destination.country}
@@ -82,28 +82,28 @@ export function DestinationDetailPage() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <div className="space-y-10 lg:col-span-8">
             <div>
-              <h2 className="font-display text-2xl font-bold text-[#0a2e38]">Overview</h2>
+              <h2 className="font-display text-2xl font-bold text-[#0f1f4b]">Overview</h2>
               <p className="mt-3 text-sm leading-relaxed text-gray-700 sm:text-base">
                 {destination.description}
               </p>
 
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div className="flex items-center gap-3 rounded-2xl bg-[#faf7f2] p-4">
-                  <Calendar className="h-5 w-5 text-[#e07a5f]" />
+                <div className="flex items-center gap-3 rounded-2xl bg-[#f4f7fc] p-4">
+                  <Calendar className="h-5 w-5 text-[#ff6b4a]" />
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
                       Best Time to Visit
                     </p>
-                    <p className="text-sm font-semibold text-[#0a2e38]">{destination.bestTime}</p>
+                    <p className="text-sm font-semibold text-[#0f1f4b]">{destination.bestTime}</p>
                   </div>
                 </div>
-                <div className="flex items-center gap-3 rounded-2xl bg-[#faf7f2] p-4">
-                  <Clock className="h-5 w-5 text-[#0f4c5c]" />
+                <div className="flex items-center gap-3 rounded-2xl bg-[#f4f7fc] p-4">
+                  <Clock className="h-5 w-5 text-[#1d4ed8]" />
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
                       Ideal Duration
                     </p>
-                    <p className="text-sm font-semibold text-[#0a2e38]">
+                    <p className="text-sm font-semibold text-[#0f1f4b]">
                       {destination.idealDuration}
                     </p>
                   </div>
@@ -112,12 +112,12 @@ export function DestinationDetailPage() {
             </div>
 
             <div>
-              <h2 className="font-display text-2xl font-bold text-[#0a2e38]">Trip Highlights</h2>
+              <h2 className="font-display text-2xl font-bold text-[#0f1f4b]">Trip Highlights</h2>
               <div className="mt-4 flex flex-wrap gap-2.5">
                 {destination.highlights.map((h) => (
                   <span
                     key={h}
-                    className="rounded-full border border-[#0f4c5c]/20 bg-[#faf7f2] px-4 py-2 text-xs font-semibold text-[#0f4c5c]"
+                    className="rounded-full border border-[#1d4ed8]/20 bg-[#f4f7fc] px-4 py-2 text-xs font-semibold text-[#1d4ed8]"
                   >
                     {h}
                   </span>
@@ -126,7 +126,7 @@ export function DestinationDetailPage() {
             </div>
 
             <div>
-              <h2 className="font-display text-2xl font-bold text-[#0a2e38]">
+              <h2 className="font-display text-2xl font-bold text-[#0f1f4b]">
                 Top Activities ({destination.activities.length})
               </h2>
               <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -135,7 +135,7 @@ export function DestinationDetailPage() {
                     key={act}
                     className="flex items-start gap-2.5 rounded-2xl border border-gray-200/70 bg-white p-4 shadow-xs"
                   >
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e07a5f]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#ff6b4a]" />
                     <span className="text-sm font-medium text-[#182226]">{act}</span>
                   </div>
                 ))}
@@ -147,7 +147,7 @@ export function DestinationDetailPage() {
           <aside className="lg:col-span-4">
             <div className="sticky top-24 overflow-hidden rounded-3xl border border-gray-200/80 bg-white shadow-xl">
               <div className="bg-teal-deep p-6 text-white">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#f4a261]">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#fbbf24]">
                   Custom Package Starting From
                 </p>
                 <p className="font-display mt-1 text-3xl font-bold">
@@ -182,7 +182,7 @@ export function DestinationDetailPage() {
                       priceLabel: `From ${formatINR(destination.startingPrice)} / person`,
                     })
                   }
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#e07a5f] py-3 text-sm font-bold text-white transition hover:bg-[#c96449]"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#ff6b4a] py-3 text-sm font-bold text-white transition hover:bg-[#e85535]"
                 >
                   <Sparkles className="h-4 w-4" />
                   Request Custom Quote
@@ -190,7 +190,7 @@ export function DestinationDetailPage() {
 
                 <a
                   href={SITE_CONTACT.phoneHref}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl border border-[#0f4c5c] py-3 text-sm font-bold text-[#0f4c5c] transition hover:bg-[#0f4c5c] hover:text-white"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl border border-[#1d4ed8] py-3 text-sm font-bold text-[#1d4ed8] transition hover:bg-[#1d4ed8] hover:text-white"
                 >
                   <Phone className="h-4 w-4" />
                   Call {SITE_CONTACT.phoneDisplay}
@@ -203,7 +203,7 @@ export function DestinationDetailPage() {
         {/* Related Destinations */}
         {related.length > 0 && (
           <div className="mt-16 border-t border-gray-200 pt-14">
-            <h2 className="font-display mb-8 text-2xl font-bold text-[#0a2e38] sm:text-3xl">
+            <h2 className="font-display mb-8 text-2xl font-bold text-[#0f1f4b] sm:text-3xl">
               More {destination.region} Destinations
             </h2>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">

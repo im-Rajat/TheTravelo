@@ -5,67 +5,95 @@ interface BrandLogoProps {
 
 export function BrandLogo({ variant = 'light', compact = false }: BrandLogoProps) {
   const isLight = variant === 'light';
+  const size = compact ? 36 : 42;
+  const gradId = `travelo-grad-${variant}-${compact ? 'sm' : 'lg'}`;
 
   return (
     <span className="inline-flex items-center gap-2.5 shrink-0 select-none">
-      {/* Custom geometric emblem for THE TRAVELO: stylized globe + soaring paper-plane wing */}
+      {/* New distinctive circular globe + soaring jet crest for THE TRAVELO */}
       <svg
-        width={compact ? 34 : 38}
-        height={compact ? 34 : 38}
-        viewBox="0 0 40 40"
+        width={size}
+        height={size}
+        viewBox="0 0 48 48"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="shrink-0 drop-shadow-sm"
+        className="shrink-0 drop-shadow-md"
         aria-hidden="true"
       >
-        <rect
-          width="40"
-          height="40"
-          rx="12"
-          fill={isLight ? '#0f4c5c' : '#0a2e38'}
+        <defs>
+          <linearGradient id={gradId} x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#1e40af" />
+            <stop offset="55%" stopColor="#2563eb" />
+            <stop offset="100%" stopColor="#06b6d4" />
+          </linearGradient>
+        </defs>
+
+        {/* Outer circular crest */}
+        <circle cx="24" cy="24" r="22" fill={`url(#${gradId})`} />
+        <circle
+          cx="24"
+          cy="24"
+          r="20.75"
+          stroke={isLight ? 'rgba(255,255,255,0.4)' : 'rgba(255,255,255,0.5)'}
+          strokeWidth="1.5"
         />
-        <rect
-          x="1"
-          y="1"
-          width="38"
-          height="38"
-          rx="11"
-          stroke="#f4a261"
-          strokeOpacity="0.45"
+
+        {/* Minimal globe meridians */}
+        <circle
+          cx="24"
+          cy="24"
+          r="13.5"
+          stroke="rgba(255,255,255,0.28)"
           strokeWidth="1.2"
         />
-        {/* Subtle orbit arc */}
+        <ellipse
+          cx="24"
+          cy="24"
+          rx="6.5"
+          ry="13.5"
+          stroke="rgba(255,255,255,0.28)"
+          strokeWidth="1.2"
+        />
         <path
-          d="M9 27.5C12.5 31 19 32.5 25.5 29.5C30 27.4 32.5 23 32.5 18"
-          stroke="#f4a261"
-          strokeWidth="1.8"
+          d="M11 24H37"
+          stroke="rgba(255,255,255,0.25)"
+          strokeWidth="1.1"
+        />
+
+        {/* Flight contrail arc */}
+        <path
+          d="M10 31.5C15.5 34.5 23.5 32.5 31 23"
+          stroke="#fbbf24"
+          strokeWidth="2.2"
           strokeLinecap="round"
         />
-        {/* Paper plane / wing mark */}
+
+        {/* Stylized soaring jet */}
         <path
-          d="M9.5 20.5L30.5 10.5L23.5 28.5L18.5 21.5L9.5 20.5Z"
-          fill="#e07a5f"
+          d="M36.5 13.5L21 20.5L25.5 23L27.5 28.5L36.5 13.5Z"
+          fill="#ffffff"
         />
         <path
-          d="M18.5 21.5L30.5 10.5L21 25L18.5 21.5Z"
-          fill="#f4a261"
+          d="M25.5 23L36.5 13.5L27.5 28.5L25.5 23Z"
+          fill="#ff6b4a"
         />
+        <circle cx="11" cy="31.2" r="1.8" fill="#fbbf24" />
       </svg>
 
       <span className="flex flex-col leading-none">
         <span
-          className={`text-[9px] font-bold uppercase tracking-[0.28em] ${
-            isLight ? 'text-[#f4a261]' : 'text-[#0f4c5c]'
+          className={`text-[9px] font-bold uppercase tracking-[0.34em] ${
+            isLight ? 'text-[#fbbf24]' : 'text-[#2563eb]'
           }`}
         >
           THE
         </span>
         <span
-          className={`font-display font-bold tracking-wider ${
-            compact ? 'text-lg' : 'text-xl'
-          } ${isLight ? 'text-white' : 'text-[#0a2e38]'}`}
+          className={`font-display font-extrabold tracking-wide ${
+            compact ? 'text-lg' : 'text-[22px]'
+          } ${isLight ? 'text-white' : 'text-[#0f1f4b]'}`}
         >
-          TRAVEL<span className="text-[#e07a5f]">O</span>
+          TRAVEL<span className="text-[#ff6b4a]">O</span>
         </span>
       </span>
     </span>

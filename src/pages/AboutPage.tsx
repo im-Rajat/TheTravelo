@@ -6,7 +6,7 @@ export function AboutPage() {
     <div className="animate-page-in pt-16">
       <section className="bg-teal-deep py-16 text-white">
         <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-[#f4a261]">About THE TRAVELO</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-[#fbbf24]">About THE TRAVELO</p>
           <h1 className="font-display mt-3 text-4xl font-bold sm:text-5xl">
             Crafting Journeys That Stay With You
           </h1>
@@ -19,7 +19,7 @@ export function AboutPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 gap-6 rounded-3xl bg-[#faf7f2] p-8 text-center md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-6 rounded-3xl bg-[#f4f7fc] p-8 text-center md:grid-cols-4">
           {[
             { value: '150+', label: 'Airline Partners' },
             { value: '50+', label: 'Global Destinations' },
@@ -27,7 +27,7 @@ export function AboutPage() {
             { value: '24/7', label: 'Human Concierge' },
           ].map((stat) => (
             <div key={stat.label}>
-              <p className="font-display text-3xl font-bold text-[#0f4c5c] sm:text-4xl">
+              <p className="font-display text-3xl font-bold text-[#1d4ed8] sm:text-4xl">
                 {stat.value}
               </p>
               <p className="mt-1 text-xs font-medium text-gray-600">{stat.label}</p>
@@ -64,10 +64,10 @@ export function AboutPage() {
                 key={val.title}
                 className="rounded-3xl border border-gray-200/70 bg-white p-6 shadow-sm"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#faf7f2] text-[#e07a5f]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#f4f7fc] text-[#ff6b4a]">
                   <Icon className="h-5 w-5" />
                 </div>
-                <h2 className="font-display mt-4 text-xl font-bold text-[#0a2e38]">{val.title}</h2>
+                <h2 className="font-display mt-4 text-xl font-bold text-[#0f1f4b]">{val.title}</h2>
                 <p className="mt-2 text-xs leading-relaxed text-gray-600">{val.desc}</p>
               </div>
             );
@@ -81,7 +81,7 @@ export function AboutPage() {
           </p>
           <Link
             to="/contact-us"
-            className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#e07a5f] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#c96449]"
+            className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#ff6b4a] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#e85535]"
           >
             Contact Our Team
             <ArrowRight className="h-4 w-4" />

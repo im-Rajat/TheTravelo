@@ -24,7 +24,7 @@ export function DestinationsPage() {
     <div className="animate-page-in pt-16">
       <section className="bg-teal-deep py-16 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1 text-xs font-semibold text-[#f4a261]">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1 text-xs font-semibold text-[#fbbf24]">
             <Compass className="h-3.5 w-3.5" />
             Curated Escapes
           </span>
@@ -45,7 +45,7 @@ export function DestinationsPage() {
                   onClick={() => setRegion(tab)}
                   className={`rounded-full px-5 py-2 text-xs font-bold transition ${
                     region === tab
-                      ? 'bg-[#e07a5f] text-white'
+                      ? 'bg-[#ff6b4a] text-white'
                       : 'border border-white/25 bg-white/10 text-white hover:bg-white/20'
                   }`}
                 >
@@ -70,8 +70,8 @@ export function DestinationsPage() {
 
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         {filtered.length === 0 ? (
-          <div className="rounded-3xl bg-[#faf7f2] py-16 text-center">
-            <p className="font-display text-2xl font-bold text-[#0a2e38]">No destinations found</p>
+          <div className="rounded-3xl bg-[#f4f7fc] py-16 text-center">
+            <p className="font-display text-2xl font-bold text-[#0f1f4b]">No destinations found</p>
             <p className="mt-2 text-sm text-gray-600">Try clearing your search or switching tabs.</p>
             <button
               type="button"
@@ -79,7 +79,7 @@ export function DestinationsPage() {
                 setQuery('');
                 setRegion('All');
               }}
-              className="mt-5 rounded-xl bg-[#0f4c5c] px-5 py-2.5 text-xs font-bold text-white"
+              className="mt-5 rounded-xl bg-[#1d4ed8] px-5 py-2.5 text-xs font-bold text-white"
             >
               Reset Filters
             </button>

@@ -20,7 +20,7 @@ export function Footer() {
   };
 
   return (
-    <footer id="footer" className="bg-[#0a2e38] text-white">
+    <footer id="footer" className="bg-[#0f1f4b] text-white">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand + Subscribe */}
@@ -40,11 +40,11 @@ export function Footer() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email for updates"
-                className="min-w-0 flex-1 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2.5 text-xs text-white placeholder:text-white/50 focus:border-[#f4a261] focus:outline-none"
+                className="min-w-0 flex-1 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2.5 text-xs text-white placeholder:text-white/50 focus:border-[#fbbf24] focus:outline-none"
               />
               <button
                 type="submit"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#e07a5f] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#c96449]"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#ff6b4a] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#e85535]"
               >
                 <Send className="h-3.5 w-3.5" />
                 Subscribe
@@ -54,7 +54,7 @@ export function Footer() {
 
           {/* Explore */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-wider text-[#f4a261]">Explore</h3>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#fbbf24]">Explore</h3>
             <ul className="mt-4 space-y-2.5 text-xs text-white/80">
               <li>
                 <Link to="/destinations" className="transition hover:text-white">
@@ -86,7 +86,7 @@ export function Footer() {
 
           {/* Support & Account */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-wider text-[#f4a261]">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#fbbf24]">
               Support &amp; Account
             </h3>
             <ul className="mt-4 space-y-2.5 text-xs text-white/80">
@@ -120,21 +120,21 @@ export function Footer() {
 
           {/* Contact & Offices */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-[#f4a261]">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#fbbf24]">
               Connect With Us
             </h3>
             <a
               href={SITE_CONTACT.phoneHref}
-              className="flex items-center gap-2 text-sm font-semibold text-white transition hover:text-[#f4a261]"
+              className="flex items-center gap-2 text-sm font-semibold text-white transition hover:text-[#fbbf24]"
             >
-              <Phone className="h-4 w-4 text-[#e07a5f]" />
+              <Phone className="h-4 w-4 text-[#ff6b4a]" />
               {SITE_CONTACT.phoneDisplay}
             </a>
             <a
               href={`mailto:${SITE_CONTACT.email}`}
               className="flex items-center gap-2 text-xs text-white/80 transition hover:text-white"
             >
-              <Mail className="h-3.5 w-3.5 text-[#f4a261]" />
+              <Mail className="h-3.5 w-3.5 text-[#fbbf24]" />
               {SITE_CONTACT.email}
             </a>
             <div className="flex items-center gap-2 pt-1">
@@ -151,14 +151,14 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={s.title}
-                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-[11px] font-bold text-white/85 transition hover:border-[#e07a5f] hover:bg-[#e07a5f] hover:text-white"
+                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-[11px] font-bold text-white/85 transition hover:border-[#ff6b4a] hover:bg-[#ff6b4a] hover:text-white"
                 >
                   {s.label}
                 </a>
               ))}
             </div>
             <div className="mt-3 rounded-xl border border-white/10 bg-white/5 p-3">
-              <p className="flex items-center gap-1.5 text-[11px] font-semibold text-[#f4a261]">
+              <p className="flex items-center gap-1.5 text-[11px] font-semibold text-[#fbbf24]">
                 <MapPin className="h-3.5 w-3.5" />
                 Office Locations
               </p>
