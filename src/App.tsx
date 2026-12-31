@@ -5,6 +5,7 @@ import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { InquiryModal, FeedbackModal, ToastContainer } from './components/Modals';
 import { TravelBot } from './components/TravelBot';
+import { WhatsAppButton } from './components/WhatsAppButton';
 import { HomePage } from './pages/HomePage';
 import { DestinationsPage } from './pages/DestinationsPage';
 import { DestinationDetailPage } from './pages/DestinationDetailPage';
@@ -54,6 +55,7 @@ export function App() {
         <InquiryModal />
         <FeedbackModal />
         <TravelBot />
+        <WhatsAppButton />
         <ToastContainer />
       </BrowserRouter>
     </UIProvider>
